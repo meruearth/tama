@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cute Plushy Tamagotchi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Plushy Friend</h1>
+            <div class="plushy-container">
+                <div class="plushy">
+                    <div class="face">
+                        <div class="eye eye-left"></div>
+                        <div class="eye eye-right"></div>
+                        <div class="mouth"></div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        
+        <div class="buttons-container">
+            <button class="btn" data-page="diary">Diary</button>
+            <button class="btn" data-page="gallery">Gallery</button>
+            <button class="btn" data-page="places">Places</button>
+            <button class="btn" data-page="wtf">WTF</button>
+        </div>
+        
+        <div id="diary" class="page">
+            <h2>Plushy Diary</h2>
+            <div id="diary-editor">
+                <h3>New Entry</h3>
+                <textarea id="diary-text" placeholder="Write your thoughts here..."></textarea>
+                <button class="btn" id="save-diary">Save Entry</button>
+                <button class="btn btn-danger" id="cancel-edit">Cancel</button>
+            </div>
+            <div id="diary-content">
+                <!-- Diary entries will be loaded here -->
+            </div>
+            <button class="btn back-btn" data-page="main">Back</button>
+        </div>
+        
+        <div id="gallery" class="page">
+            <h2>Photo Gallery</h2>
+            <p>Share pictures of your plushy adventures!</p>
+            <input type="file" id="upload" accept="image/*" style="display: none;">
+            <button class="btn" id="upload-btn">Upload Picture</button>
+            <div id="gallery-content">
+                <!-- Gallery images will be loaded here -->
+            </div>
+            <button class="btn back-btn" data-page="main">Back</button>
+        </div>
+        
+        <div id="places" class="page">
+            <h2>Adventure Places</h2>
+            <div id="places-content">
+                <div class="place">
+                    <h3>Rainbow Park</h3>
+                    <p>The most colorful place with slides and swings!</p>
+                </div>
+                <div class="place">
+                    <h3>Candy Castle</h3>
+                    <p>A delicious castle made of sweets and treats!</p>
+                </div>
+                <div class="place">
+                    <h3>Cloud Palace</h3>
+                    <p>So fluffy and high in the sky!</p>
+                </div>
+                <div class="place">
+                    <h3>Starlight Beach</h3>
+                    <p>Where the waves glow at night!</p>
+                </div>
+            </div>
+            <button class="btn back-btn" data-page="main">Back</button>
+        </div>
+        
+        <div id="wtf" class="page">
+            <h2>What's This Friend?</h2>
+            <div id="wtf-content">
+                <p>Plushy Friend is your virtual pet companion!</p>
+                <p>• Diary: Write about your adventures</p>
+                <p>• Gallery: Share photos of fun times</p>
+                <p>• Places: Discover new spots to explore</p>
+                <p>Made with 💖 using 8-bit magic!</p>
+            </div>
+            <button class="btn back-btn" data-page="main">Back</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
